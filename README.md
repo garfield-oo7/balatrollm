@@ -18,7 +18,7 @@ I tested the harness with `gpt-6-luna` (high reasoning, Red Deck, White Stake) i
 
 Only the first change had a measurable effect: the model got further when the harness only gave it facts and left the decisions to the model. In the last two passes it won 42 of 400 games.
 
-Related: my [BalatroBench fork](https://github.com/garfield-oo7/balatrobench) has the model comparisons, and [balatro-rl](https://github.com/garfield-oo7/balatro-rl) is my reinforcement learning agent for the same game.
+Related: my [BalatroBench fork](https://github.com/garfield-oo7/balatrobench) has the model comparisons, and [balatro_rl](https://github.com/garfield-oo7/balatro_rl) is my reinforcement learning agent for the same game.
 
 ---
 
